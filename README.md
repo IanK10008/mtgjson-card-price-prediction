@@ -70,8 +70,12 @@ forecasting/notebooks/
                           model dataset, feature EDA
     modelling/            TCGplayer line: baselines (05), classifiers and the gate (06),
                           the one time test (07), walk forward (08)
-    ck/                   Card Kingdom line: CK01 to CK04C data build,
-                          modelling/ CK05 to CK08
+    ck/                   Card Kingdom line:
+        01_data_rules/    CK01, source rules
+        02_card_age/      CK02, card age cutoff
+        03_lag_and_split/ CK03, lags and splits
+        04_model_dataset/ CK04A to CK04C, model dataset, feature EDA, no move threshold
+        modelling/        CK05 to CK08
     ck_with_tcg/          Card Kingdom with TCGplayer features:
                           09 series matching and cross vendor features,
                           10 classifier, 11 regressor,
@@ -94,7 +98,7 @@ or Kaggle with its outputs.
 | The final result and what it means | `forecasting/notebooks/ck_with_tcg/12_walkforward/CK12D3_report_all129.ipynb` (last two cells) |
 | How the test was scored, once, under a lock file | `.../12_walkforward/CK12D2_final_test_all129.ipynb` |
 | Why this feature set and this cutoff | `.../12_walkforward/CK12B_walkforward_results_report_v2.ipynb` |
-| How the data was built | `pipelines/MTGJSON_Price_Pipeline.ipynb`, then `forecasting/notebooks/ck/CK04A_build_model_dataset_dataend_20261028.ipynb` |
+| How the data was built | `pipelines/MTGJSON_Price_Pipeline.ipynb`, then `forecasting/notebooks/ck/04_model_dataset/CK04A_build_model_dataset_dataend_20261028.ipynb` |
 | The rules the project followed | `Documentation/forecasting/LEAKAGE_AND_VALIDATION.md`, `Documentation/forecasting/MODEL_EVALUATION_RULES.md` |
 
 Some notebooks are several megabytes because the charts are saved inside them. If GitHub will

@@ -29,7 +29,7 @@ files record the library version they were fitted with.
 | `forecasting/notebooks/01_01` to `04B` | Local | TCGplayer line: rules, card age, lags, dataset, feature EDA |
 | `forecasting/notebooks/modelling/05*`, `06*` | Local and Kaggle | Baselines and classifiers; `*_kaggle*` names are the Kaggle copies |
 | `forecasting/notebooks/modelling/07`, `08*` | Local and Kaggle | Gate, one-time test, walk-forward |
-| `forecasting/notebooks/ck/CK01` to `CK04C` | Local | Card Kingdom line: rules, card age, lags, dataset |
+| `forecasting/notebooks/ck/01_data_rules` to `04_model_dataset` (CK01 to CK04C) | Local | Card Kingdom line: rules, card age, lags, dataset |
 | `forecasting/notebooks/ck/modelling/05*`, `06*` | Kaggle and Colab | Classifier and regressor fits |
 | `forecasting/notebooks/ck/modelling/07*`, `08*` | Local and Colab | Gate and intervals local, refit and scoring on Colab |
 | `forecasting/notebooks/ck_with_tcg/09*` | Local | Series matching and cross-vendor features |
