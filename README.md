@@ -7,10 +7,24 @@ The work ran from October to December 2026. This repository holds the notebooks 
 outputs of the runs that produced the results, the documentation written alongside them, and
 the result tables and charts of the final test. It does not hold the data.
 
+## About this repository
+
+This repository is a simplified version of the work. It shows the kind of working and the steps
+that were gone through so far. The more detailed and more complex documentation stays on the
+author's local machine and is not published here. Some documentation and some folders are
+therefore missing, and a few of the included documents point to local files that are not part of
+this copy (for example the running decision log and the runbook).
+
+The notebooks cannot be rerun without the data. Anyone who wants to build on this work is
+recommended to fork the repository and reverse build their own version with AI assistance, in the
+way this project was built. A good order is to start from the final report, work back through the
+modelling notebooks, and finish at the pipeline that builds the data. The missing documentation is
+best rebuilt along the way, not searched for.
+
 ## The result
 
 The final model is a two part gate on the Card Kingdom line: a classifier gives P(move) and a
-regressor gives the size and direction; where P(move) is below a cutoff the forecast is set to 0.
+regressor gives the size and direction. Where P(move) is below a cutoff the forecast is set to 0.
 
 Scored once on a held out block of 13 base days (h = 7: 2026-10-08 to 10-21, h = 14:
 2026-10-01 to 10-13), with 129 features:
@@ -25,7 +39,7 @@ Scored once on a held out block of 13 base days (h = 7: 2026-10-08 to 10-21, h =
 
 `MAE_vs_zero` is the mean absolute error of the forecast divided by the mean absolute error of
 forecasting no change at all. The regressor on its own is far worse than "no change"
-(`MAE_vs_zero` 4.76 and 2.63), because it is fitted on moved rows only; the classifier gate is
+(`MAE_vs_zero` 4.76 and 2.63), because it is fitted on moved rows only. The classifier gate is
 what brings the score below 1.
 
 Read as a decision: when the gate forecasts a fall, 64% of those rows really fell, against a
@@ -69,7 +83,7 @@ ENVIRONMENTS.md           Which notebook ran where, and with which versions
 ```
 
 Notebooks whose name ends in `_dataend_20261028` are the rebuild of the same step on the data
-cut used by the modelling; the notebook without the suffix is the earlier build of that step.
+cut used by the modelling. The notebook without the suffix is the earlier build of that step.
 A folder named `colab_kaggle_runs/` or `kaggle_runs/` holds the copy that came back from Colab
 or Kaggle with its outputs.
 
@@ -148,8 +162,8 @@ notebook code, the data processing and the modelling flow, the check cells, and 
 written documentation, including this README.
 
 What that does not cover: every run was started and executed by the author, on the author's
-machine or in the author's Colab and Kaggle accounts; the outputs in the notebooks are those
-real runs; and the decisions are the author's, including the label rule, the feature set, the
+machine or in the author's Colab and Kaggle accounts. The outputs in the notebooks are those
+real runs. The decisions are the author's, including the label rule, the feature set, the
 gate cutoff, which block the final test was allowed to score, and when to stop. Where the
 assistant made a recommendation that was then adopted, some notebooks record it that way next
 to the decision, so the two can be told apart.
