@@ -1,0 +1,85 @@
+FORECASTING ENVIRONMENT NOTES
+Written 2026-10-28. Checked on python.org, PyPI and the release notes of the projects on that date.
+
+1. PYTHON
+Target: Python 3.15 (new in 3.15: lazy imports, PEP 810).
+Latest stable on python.org: 3.15.2 (3.15.0 was released on 2026-10-09).
+Fallback if an install or import fails: Python 3.14.
+
+2. PACKAGE VERSIONS (same as forecasting/requirements.txt)
+Package        Version   Python 3.15 on Windows
+numpy          2.5.4     ready-made wheel
+pandas         3.1.0     ready-made wheel, 3.15 listed by the project
+pyarrow        26.0.0    ready-made wheel
+requests       2.34.2    pure Python
+scikit-learn   1.9.1     ready-made wheel
+scipy          1.18.1    ready-made wheel
+statsmodels    0.15.0    ready-made wheel
+lightgbm       4.7.0     generic wheel, 3.15 NOT declared by the project (listed up to 3.14)
+xgboost        3.4.1     generic wheel, 3.15 NOT declared by the project (listed up to 3.14), needs Python 3.12 or later
+joblib         1.6.0     pure Python
+matplotlib     3.11.2    ready-made wheel
+ipykernel      7.4.0     enough to run notebooks in VS Code
+pytest         9.1.1     3.15 supported
+
+Install:   pip install -r forecasting/requirements.txt
+Then check: python -c "import lightgbm, xgboost"
+After the first full run, freeze the exact versions:  pip freeze > forecasting/requirements_frozen.txt
+Record the LightGBM and XGBoost versions next to every saved model, because a different version can pick different random search candidates.
+
+3. LIGHTGBM 4.7.0, WHAT IS NEW (from the release notes, not the official GitHub page)
+- Polars input is supported.
+- scikit-learn fit() methods have new arguments eval_X and eval_y. The old eval_set is deprecated.
+- LGBMClassifier.decision_function() was added.
+- PyArrow tables are accepted by the scikit-learn methods. Arrow arrays and Polars series can be passed as position.
+- Evaluation result attributes can be read by name.
+- dask, graphviz, joblib, matplotlib and psutil are imported lazily.
+- Dataset.set_position() now updates self.position.
+- Parameters are loaded from the model string.
+- regression_l1 is not allowed together with linear trees.
+- Python 3.14 is officially supported. Minimum Python is 3.10. Python 3.7 and 3.8 support was removed. The minimum pyarrow version was raised.
+- GPU: first ROCm/HIP builds and multi-GPU support for NVIDIA through NCCL.
+Earlier changes worth knowing (4.6.0): feature_name and categorical_feature can no longer be passed through train() and cv(). Put them in the Dataset instead.
+
+4. XGBOOST 3.2 TO 3.4.1, WHAT IS NEW (from the release notes)
+3.4.1 (2026-08-14): fixes model slicing with category containers.
+3.4.0 (2026-08-04):
+- The hist tree method's vector-leaf (multi-output) trees are feature complete and still experimental. They support categorical features, DART, monotonic and interaction constraints, and min_child_weight.
+- Quantile regression and mean absolute error now use smooth approximations to set leaf values, so results can differ slightly from older versions.
+- The random-forest wrappers are deprecated. Use num_parallel_tree directly.
+- Column-split support and XGDMatrixCreateFromFile were removed.
+- The federated learning plugin is no longer in the Python wheels.
+- Booster.trees_to_dataframe() uses pandas NA for unavailable vector-leaf values.
+3.3.0 (2026-06-17):
+- New expectile regression: objective reg:expectileerror, metric expectile, parameter expectile_alpha.
+- Categorical features are enabled by default (enable_categorical stays available).
+- Reproducible sampling through a local random number generator with saved state.
+- TreeSHAP moved to QuadratureTreeSHAP.
+- The gblinear booster is deprecated and will be removed.
+- Minimum Python is 3.12. Pandas column names must be unique.
+3.2.0 (2026-02-09):
+- Pandas 3.0 support and a Python 3.14 classifier.
+- The old command line interface was removed.
+
+5. TEST ON PYTHON 3.15 (cloud only, Linux, Python 3.15.0b4, NOT your Windows machine)
+All packages in section 2 installed without errors with the exact versions.
+Smoke test on synthetic data (20000 rows, 10 percent missing values on purpose, linear signal):
+Model                   MAE      Note
+No change baseline      0.0462
+LightGBM                0.0401   takes missing values directly, 0.3 s
+XGBoost                 0.0402   takes missing values directly, 0.3 s
+OLS (statsmodels)       0.0397   missing values filled with the median first
+Ridge                   0.0397   same
+OLS was best only because the synthetic signal is linear. These numbers say the code runs. They say nothing about MTG prices.
+Also confirmed: the Python 3.15 "lazy import" statement, parquet write and read, and LightGBM eval_X and eval_y.
+Still to do on your machine: python -c "import lightgbm, xgboost"
+
+Sources
+https://www.python.org/downloads/
+https://pyreadiness.org/3.15/
+https://pypi.org/project/lightgbm/
+https://pypi.org/project/xgboost/
+https://newreleases.io/project/pypi/lightgbm/release/4.7.0
+https://xgboost.readthedocs.io/en/stable/changes/v3.4.0.html
+https://xgboost.readthedocs.io/en/stable/changes/v3.3.0.html
+https://xgboost.readthedocs.io/en/stable/changes/v3.2.0.html

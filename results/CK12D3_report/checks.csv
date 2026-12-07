@@ -1,0 +1,7 @@
+check,detail,passed
+"1 CK12D1 and CK12D2 finished with every check passed, and the lock says the test block was scored","CK12D1 16 of 16 PASS, CK12D2 23 of 23 PASS, lock status scored, scoring runs 1",True
+2 the test predictions have one row per row of the scores and the valid predictions one row per valid row of CK12D1,"test rows [1794656, 1788050], valid rows [1915086, 1874289]",True
+"3 the gate score recomputed from the predictions equals the saved score (test B, test A, valid A; both horizons)",all six equal within 1e-5: True,True
+"4 all 18 chart files exist, are not empty, and are listed once in the figure index","18 files, smallest 48,468 bytes",True
+5 the confusion matrices drawn equal the gate decisions of the saved test predictions,"cells recomputed from p_move for test B, both horizons",True
+6 the 70 percent hit rate recomputed from the saved lower and upper limits equals the saved table (test B),equal for both horizons: True,True

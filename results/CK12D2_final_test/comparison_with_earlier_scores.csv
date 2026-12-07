@@ -1,0 +1,6 @@
+what,tau h7,tau h14,gate h7,gate h14
+"CK12D2 test, model B, all129, chosen tau (this run; old test block)",0.66,0.68,0.8404513930863484,0.8585647840993895
+"CK07B2 test, base63, final model B (same block, scored twice)",0.62,0.64,0.8911319051780331,0.9017280980243446
+"CK12B validation, all129, chosen tau, mean of the folds",0.66,0.68,0.8886706666666666,0.893614
+"CK12B validation, all129, chosen tau, last fold (h7 val_3, h14 val_2)",0.66,0.68,0.872308,0.887483
+"CK12A validation, all129, fixed tau, last fold (h7 val_3, h14 val_2)",0.62,0.64,0.872053,0.889018

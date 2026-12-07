@@ -1,0 +1,27 @@
+# Environment for the forecasting notebooks (EDA, data preparation, modelling).
+# Target: Python 3.15.x (3.15 added lazy imports, PEP 810).
+# Versions below were the latest on PyPI on 2026-10-28. "cp315 wheel" means a ready made
+# Windows wheel for Python 3.15 exists. If an install fails, use Python 3.14 instead.
+# After the first full run, check with `pip freeze` that nothing changed, and record the
+# LightGBM and XGBoost versions next to every saved model.
+
+# Data (all have cp315 wheels)
+numpy==2.5.4
+pandas==3.1.0
+pyarrow==26.0.0
+requests==2.34.2
+
+# Modelling
+scikit-learn==1.9.1      # cp315 wheel
+scipy==1.18.1            # cp315 wheel
+statsmodels==0.15.0      # cp315 wheel
+lightgbm==4.7.0          # generic py3 wheel, Python 3.15 not declared by the project
+xgboost==3.4.1           # generic py3 wheel, needs Python >=3.12, Python 3.15 not declared by the project
+
+# Saving and plotting
+joblib==1.6.0            # pure Python
+matplotlib==3.11.2       # cp315 wheel
+
+# Notebooks and tests
+ipykernel==7.4.0         # enough for VS Code notebooks
+pytest==9.1.1

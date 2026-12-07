@@ -1,0 +1,57 @@
+claim,in the text,from the saved file,equal
+gate h7,0.8405,0.8405,True
+regressor h7,4.7547,4.7547,True
+collected h7,35.5%,35.5%,True
+answer key h7,0.5502,0.5502,True
+rmse gate h7,0.9318,0.9318,True
+old h7,0.8911,0.8911,True
+val h7,0.8887,0.8887,True
+days h7,13,13,True
+best day h7,0.8113,0.8113,True
+worst day h7,0.8628,0.8628,True
+group best h7,0.8231,0.8231,True
+group worst h7,0.9077,0.9077,True
+auc h7,0.9351,0.9351,True
+acc h7,88.1%,88.1%,True
+gate h14,0.8586,0.8586,True
+regressor h14,2.6328,2.6328,True
+collected h14,37.8%,37.8%,True
+answer key h14,0.6263,0.6263,True
+rmse gate h14,0.9276,0.9276,True
+old h14,0.9017,0.9017,True
+val h14,0.8936,0.8936,True
+days h14,13,13,True
+best day h14,0.8412,0.8412,True
+worst day h14,0.8730,0.8730,True
+group best h14,0.8434,0.8434,True
+group worst h14,0.9289,0.9289,True
+auc h14,0.9223,0.9223,True
+acc h14,84.1%,84.1%,True
+A gate h7,0.8506,0.8506,True
+B gate h7,0.8405,0.8405,True
+B minus A h7,1.02,1.02,True
+same gate h7,98.2%,98.2%,True
+flat share h7,90.0%,90.0%,True
+moved share h7,79.6%,79.6%,True
+recall h7,63.2%,63.2%,True
+hit h7,86.7%,86.7%,True
+hit moved h7,44.9%,44.9%,True
+hit kept moved h7,71.1%,71.1%,True
+reg trees h7,25,25,True
+reg above h7,103.52,103.52,True
+clf trees h7,1282,1282,True
+clf above h7,0.00,0.00,True
+A gate h14,0.8705,0.8705,True
+B gate h14,0.8586,0.8586,True
+B minus A h14,1.19,1.19,True
+same gate h14,98.1%,98.1%,True
+flat share h14,84.8%,84.8%,True
+moved share h14,82.7%,82.7%,True
+recall h14,71.4%,71.4%,True
+hit h14,81.5%,81.5%,True
+hit moved h14,52.0%,52.0%,True
+hit kept moved h14,69.0%,69.0%,True
+reg trees h14,25,25,True
+reg above h14,61.49,61.49,True
+clf trees h14,950,950,True
+clf above h14,0.00,0.00,True

@@ -1,0 +1,19 @@
+file,what,source_tables,bytes
+chart_01_gain_train_valid_test.png,"gain over no change on train, valid, test A, test B",train_valid_test_summary.csv,59525
+chart_02_gate_by_base_day.png,gate MAE_vs_zero by test base day against the valid range,"test_scores_by_base_day*.csv, valid predictions",86982
+chart_03_confusion_matrices.png,"confusion matrices of the gate, valid A, test A, test B",confusion_matrix_all_blocks.csv,121281
+chart_04_error_by_confusion_cell.png,"absolute error of no change and of the gate by confusion cell, test A and B",error_by_confusion_cell_test.csv,52283
+chart_05_direction.png,"direction of the gated forecast on moved rows, test A and B",direction_of_forecast_test.csv,76836
+chart_06_gate_by_price_group.png,"gate MAE_vs_zero by price group, valid A, test A, test B","test_scores_by_price_group*.csv, valid predictions",68996
+chart_07_gate_by_finish.png,"gate MAE_vs_zero by finish, valid A, test A, test B","test_scores_by_finish*.csv, valid predictions",48468
+chart_08_forecast_size_calibration.png,average forecast against average real change in 15 groups of kept rows,test and valid predictions,98591
+chart_09_roc_and_calibration.png,"ROC curve and calibration of P(move), valid A, test A, test B","valid and test predictions, calibration_deciles.csv",200723
+chart_10_interval_hit_by_cell.png,"hit rate of the 70 percent interval by cell, valid and test",interval_valid_vs_test_by_cell.csv,116739
+chart_11_interval_offsets.png,"interval offsets by cell, 70 and 80 percent",interval_offsets_from_valid_model_A.csv,70863
+chart_12_interval_hit_gate_outcome.png,"interval hit rate by gate decision and outcome, test A and B",test_interval_2x2.csv,58403
+chart_13_interval_by_week.png,"interval hit rate by calendar week, test A and B",test_interval_by_week.csv,50081
+chart_14_B_against_A.png,"forecasts of A and B on test rows, and the daily difference in gate score","test predictions, test_scores_by_base_day*.csv",280186
+chart_15_loss_by_trees.png,test loss against trees for A and B next to the validation curve of A,"test_loss_by_trees.csv, CK12A loss curves",156168
+chart_16a_feature_importance_top10.png,"ten largest features by gain in B, with A beside them",importance tables of CK12D1 and CK12C,126557
+chart_16b_feature_importance_groups.png,"share of the total gain by feature group, A and B",importance_by_group.csv of CK12D1 and CK12C,61676
+chart_17_earlier_scores.png,gate gain of this test next to CK07B2 and the CK12B validation scores,"comparison_with_earlier_scores.csv, test_B_vs_A.csv",68559

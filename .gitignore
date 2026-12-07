@@ -1,0 +1,27 @@
+# Data is never committed. The repository holds code, documentation and results only.
+*.parquet
+*.ubj
+*.pkl
+*.joblib
+*.zip
+*.7z
+*.gz
+AllPrices.json
+AllSets_Data/
+mtgjson/
+tcgcsv/
+forecasting/data/
+forecasting/models/
+forecasting/reports/
+_scratch*/
+_to_delete/
+backup_*/
+zip_backup_*/
+**/zips/
+**/.ipynb_checkpoints/
+**/archive/
+memory.md
+.venv/
+__pycache__/
+.DS_Store
+Thumbs.db

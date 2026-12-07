@@ -1,0 +1,217 @@
+{
+ "notebook": "CK12D2_final_test_all129",
+ "written_before_any_test_file_was_opened": true,
+ "feature_set": "all129",
+ "n_features": 129,
+ "tau": {
+  "h7": 0.66,
+  "h14": 0.68
+ },
+ "trees": {
+  "7_clf": 1282,
+  "7_reg": 2977,
+  "14_clf": 950,
+  "14_reg": 2000
+ },
+ "model_sha256": {
+  "h7_clf_all129": "314b854acd4682da84b0cfb49f966526596055cb1f12e6728ae4a07cda9d922b",
+  "h7_reg_all129": "92a1d7fa86133b40f9519e9106743d3067762202d50a0c06b8fbae1e32ddfad4",
+  "h14_clf_all129": "21f5388a286c1ac5037097c75a5c2a00ce1a4d5dffbff061c4eff397aceba106",
+  "h14_reg_all129": "9b09066d1bcf5874e2c8466b19c6904d2c9064d5f99c3b569d137c09f456eb7c"
+ },
+ "model_A": "CK12D1, fitted on the train block only, trees of CK12A",
+ "trees_A": {
+  "7_clf": 1068,
+  "7_reg": 2481,
+  "14_clf": 792,
+  "14_reg": 1667
+ },
+ "model_A_sha256": {
+  "h7_clf_all129_A": "57ef80988c8bb9bb7e6df583ef04085de6cc92c1b1d39ed7949b7b6e130a773a",
+  "h7_reg_all129_A": "d78c214904bb188b930bdd7aafd56c7f40966b93e9189e63a6f47b85eca97712",
+  "h14_clf_all129_A": "99645f2978bc741fc5a100f5d96dd5dfcda8a0981c8a951092891edc0febd1af",
+  "h14_reg_all129_A": "43a47bb0fcc0893fbf652d53f92e5994bb29bb4b82e7b5329ababb68df8c330d"
+ },
+ "interval_levels": [
+  0.7,
+  0.8
+ ],
+ "interval_method": "CK07A method B: 4 price groups x gate kept or set to 0, offsets = quantiles of err% = y% - f% on the validation predictions of model A",
+ "interval_offsets": {
+  "h7_level0.70": {
+   "lower_pct": [
+    [
+     -9.12957273592751,
+     0.0
+    ],
+    [
+     -12.035244620353097,
+     0.0
+    ],
+    [
+     -12.456153387754522,
+     0.0
+    ],
+    [
+     -6.513697486690565,
+     0.0
+    ]
+   ],
+   "upper_pct": [
+    [
+     18.680555090196027,
+     0.0
+    ],
+    [
+     17.817895456172675,
+     0.0
+    ],
+    [
+     14.356610055230028,
+     0.0
+    ],
+    [
+     7.0363905409490535,
+     0.0
+    ]
+   ]
+  },
+  "h7_level0.80": {
+   "lower_pct": [
+    [
+     -12.751713864978736,
+     0.0
+    ],
+    [
+     -16.401568604466856,
+     0.0
+    ],
+    [
+     -16.401528350206195,
+     -12.658227707841155
+    ],
+    [
+     -8.50616734558373,
+     0.0
+    ]
+   ],
+   "upper_pct": [
+    [
+     27.711186358989572,
+     0.0
+    ],
+    [
+     24.245943047281045,
+     0.0
+    ],
+    [
+     20.006488992705812,
+     8.73362428413948
+    ],
+    [
+     9.383488976596507,
+     4.76417356947947
+    ]
+   ]
+  },
+  "h14_level0.70": {
+   "lower_pct": [
+    [
+     -11.546054519386884,
+     0.0
+    ],
+    [
+     -16.683613854464507,
+     0.0
+    ],
+    [
+     -15.491910518409151,
+     -13.422818276969462
+    ],
+    [
+     -8.302829240018838,
+     -6.250078457678823
+    ]
+   ],
+   "upper_pct": [
+    [
+     24.990970599694155,
+     0.0
+    ],
+    [
+     21.661225897146263,
+     0.0
+    ],
+    [
+     18.68407133391537,
+     15.503875281954155
+    ],
+    [
+     8.580072489026431,
+     5.561735191476128
+    ]
+   ]
+  },
+  "h14_level0.80": {
+   "lower_pct": [
+    [
+     -15.097185138313328,
+     0.0
+    ],
+    [
+     -21.586100475897904,
+     0.0
+    ],
+    [
+     -19.588066396718354,
+     -20.20201972629066
+    ],
+    [
+     -10.501389819001782,
+     -9.09918103416884
+    ]
+   ],
+   "upper_pct": [
+    [
+     30.082595549997873,
+     0.0
+    ],
+    [
+     26.947342726883292,
+     0.0
+    ],
+    [
+     24.862804682079652,
+     25.31645494910668
+    ],
+    [
+     11.184745682486396,
+     8.699434940980598
+    ]
+   ]
+  }
+ },
+ "test_block": {
+  "h7": {
+   "first_base_day": "2026-10-08",
+   "last_base_day": "2026-10-21",
+   "rows": 1794656
+  },
+  "h14": {
+   "first_base_day": "2026-10-01",
+   "last_base_day": "2026-10-14",
+   "rows": 1788050
+  }
+ },
+ "score": "gate MAE_vs_zero (model MAE / MAE of no change), RMSE as reference, per base day, price group, finish",
+ "compared_with": [
+  "CK07B2 test, base63, model B (second look)",
+  "CK12A / CK12B validation folds, all129, fixed tau and chosen tau",
+  "model A (train only) on the same test rows",
+  "train and valid scores of model A (CK12D1)"
+ ],
+ "decisions": "feature set all129 and tau 0.66 / 0.68: memory.md section 249; old test block only: section 249g",
+ "not_used": "any base day after 2026-10-21",
+ "rescore_allowed": false,
+ "sample_mode": false
+}

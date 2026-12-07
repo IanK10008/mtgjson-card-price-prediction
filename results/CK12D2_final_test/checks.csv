@@ -1,0 +1,24 @@
+check,detail,passed
+1 the four model files are the models of CK12C,"4 files, size and SHA-256 equal the records: True",True
+2 the four records have the same 129 features in the same order,"129 columns, identical in all records: True, rarity_code is categorical, trees {(7, 'clf'): 1282, (7, 'reg'): 2977, (14, 'clf'): 950, (14, 'reg'): 2000}",True
+"3 the four model files of A are the models of CK12D1, fitted on train only with the CK12A trees","4 files, size and SHA-256 equal the records: True, trees {(7, 'clf'): 1068, (7, 'reg'): 2481, (14, 'clf'): 792, (14, 'reg'): 1667}, CK12D1 checks: 16 of 16 PASS",True
+"4 the interval offsets were built from the validation predictions of A, before any test file was opened","valid rows {7: 1915086, 14: 1874289}, 4 sets of 8 cells, test files opened so far: 0",True
+"5 every test row is in the panel, with a real CK price on its base day","rows [1794656, 1788050] found [1794656, 1788050] distinct [1794656, 1788050], expected from split_summary [1794656, 1788050], no base day inside the first 28 days: True",True
+6 the code reproduces the saved 09B columns on train_full rows,"400 series, 28,097 rows of 28,097 found in the saved file, 67 columns, worst relative difference 5.92e-08, empty in one only 0",True
+"7 the test columns are written for every selected row, no infinite value","2,764,305 rows, 67 columns, infinite values 0",True
+8 look ahead (last 3 days removed),"cut day 2026-10-18, 400 series, 6,615 test rows compared, worst relative difference 5.89e-08, empty in one only 0",True
+"9 every test row has the new columns, the 129 columns equal the record, rarity_code is 0 to 4","rows [1794656, 1788050], with new columns [1794656, 1788050], columns [129, 129]",True
+"10 the forecasts of the 8 models are finite, p_move is between 0 and 1, and the segment forecast equals a normal predict call (1 thread, 20,000 rows, atol 1e-5)","p_move ok [True, True], finite [True, True], segments equal predict [True, True]",True
+"11 the lock file was written before the answers y were read, and y matches the forecast rows one by one","lock 10:36:44, first read of y 10:36:45, rows [1794656, 1788050]",True
+"12 the cuts (base day, price group, finish) add up to the overall score",3 cuts x 3 error sums x 2 horizons: 18 of 18 equal,True
+"13 the gate rule: P(move) below tau gives 0, nothing else is changed","tau {7: 0.66, 14: 0.68}, share set to 0: h7 0.822, h14 0.686",True
+"14 this is the block of the earlier scoring: same rows, same share moved, same MAE of no change as CK07B2","rows [1794656, 1788050], share moved [0.223928, 0.363893], MAE of no change [0.034835, 0.062492]",True
+"15 model A: the cuts (base day, price group, finish) add up to its overall score, the gate rule holds, and the table of Step 8b equals the scores",18 of 18 sums equal,True
+"16 the four cells of every confusion matrix add up to the rows, agree with the share set to 0, and the cells of the error table add up to the gate error","8 matrices, cells add up: True, share set to 0 equal: True, error cells add up: True",True
+"17 the offsets used on the test equal the offsets written to the plan before the lock, the cells add up to the overall hits, and every lower limit is at or below its upper limit","offsets equal: True, cells add up: True, lower <= upper: True",True
+18 the test loss after the last tree equals the loss of the saved forecasts (8 models),regressor MAE and classifier log loss equal within 1e-5 relative: True,True
+19 every number quoted in the findings equals the value in the saved file,"56 numbers, 56 equal",True
+20 the eight model files were not changed by this run,SHA-256 before and after equal for 8 files,True
+"21 only the two test files were opened as tables, and y was read after the lock","files opened: ['h7/test.parquet', 'h14/test.parquet']",True
+22 the lock file records this scoring,"status scored, scoring runs 1",True
+"23 the saved prediction files have one row per test row and the columns of A, B and the four intervals","rows [1794656, 1788050], columns of A and intervals present: True",True

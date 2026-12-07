@@ -1,0 +1,98 @@
+horizon,model,kind,trees,loss_name,loss
+7,B,regressor,25,test MAE (log units),0.08138109492842968
+7,B,regressor,50,test MAE (log units),0.10987069164727015
+7,B,regressor,100,test MAE (log units),0.13880433948405219
+7,B,regressor,200,test MAE (log units),0.1566880550119872
+7,B,regressor,300,test MAE (log units),0.16021706360452725
+7,B,regressor,500,test MAE (log units),0.1625782972966642
+7,B,regressor,700,test MAE (log units),0.16340134731023637
+7,B,regressor,900,test MAE (log units),0.16416738488437332
+7,B,regressor,1100,test MAE (log units),0.16470658105295868
+7,B,regressor,1300,test MAE (log units),0.16493445542354573
+7,B,regressor,1500,test MAE (log units),0.16508026797118755
+7,B,regressor,1700,test MAE (log units),0.16522349577462594
+7,B,regressor,1900,test MAE (log units),0.16538347061919817
+7,B,regressor,2100,test MAE (log units),0.16546280975568275
+7,B,regressor,2300,test MAE (log units),0.16550319794563684
+7,B,regressor,2500,test MAE (log units),0.16556411281139063
+7,B,regressor,2700,test MAE (log units),0.16554250703077322
+7,B,regressor,2900,test MAE (log units),0.1655904465157237
+7,B,regressor,2977,test MAE (log units),0.16562670867087229
+7,B,classifier,25,test log loss,0.3886847672527863
+7,B,classifier,50,test log loss,0.3292941854266184
+7,B,classifier,100,test log loss,0.28561262449186275
+7,B,classifier,200,test log loss,0.2687362587636533
+7,B,classifier,300,test log loss,0.26666868821634643
+7,B,classifier,500,test log loss,0.265193657214385
+7,B,classifier,700,test log loss,0.2646138952986289
+7,B,classifier,900,test log loss,0.26434372479901974
+7,B,classifier,1100,test log loss,0.26415599382815214
+7,B,classifier,1282,test log loss,0.26408437924630346
+7,A,regressor,25,test MAE (log units),0.08129207113808995
+7,A,regressor,50,test MAE (log units),0.10964022189475321
+7,A,regressor,100,test MAE (log units),0.13902871284337354
+7,A,regressor,200,test MAE (log units),0.1576747399380503
+7,A,regressor,300,test MAE (log units),0.16158873272161925
+7,A,regressor,500,test MAE (log units),0.16354050274080562
+7,A,regressor,700,test MAE (log units),0.1641039014996855
+7,A,regressor,900,test MAE (log units),0.1642922821606536
+7,A,regressor,1100,test MAE (log units),0.16432863577432355
+7,A,regressor,1300,test MAE (log units),0.16437890865139096
+7,A,regressor,1500,test MAE (log units),0.16433809199530056
+7,A,regressor,1700,test MAE (log units),0.16431570463563408
+7,A,regressor,1900,test MAE (log units),0.16432612998427334
+7,A,regressor,2100,test MAE (log units),0.1642978293823683
+7,A,regressor,2300,test MAE (log units),0.16425351799770793
+7,A,regressor,2481,test MAE (log units),0.1642043913552723
+7,A,classifier,25,test log loss,0.3890279737839103
+7,A,classifier,50,test log loss,0.3301973163163646
+7,A,classifier,100,test log loss,0.2869920864532525
+7,A,classifier,200,test log loss,0.27071309195831444
+7,A,classifier,300,test log loss,0.26877103688383996
+7,A,classifier,500,test log loss,0.2677275664023346
+7,A,classifier,700,test log loss,0.26739177989534385
+7,A,classifier,900,test log loss,0.2672792567549556
+7,A,classifier,1068,test log loss,0.2673057336128793
+14,B,regressor,25,test MAE (log units),0.10188267549474506
+14,B,regressor,50,test MAE (log units),0.1257383172986994
+14,B,regressor,100,test MAE (log units),0.14898146159560396
+14,B,regressor,200,test MAE (log units),0.1625592800376894
+14,B,regressor,300,test MAE (log units),0.16352845739284277
+14,B,regressor,500,test MAE (log units),0.16375206699017913
+14,B,regressor,700,test MAE (log units),0.16406524741903353
+14,B,regressor,900,test MAE (log units),0.1641952685724055
+14,B,regressor,1100,test MAE (log units),0.16425995815482522
+14,B,regressor,1300,test MAE (log units),0.16442193370740465
+14,B,regressor,1500,test MAE (log units),0.1644670017504809
+14,B,regressor,1700,test MAE (log units),0.16448527453352108
+14,B,regressor,1900,test MAE (log units),0.16453360733861233
+14,B,regressor,2000,test MAE (log units),0.16453033555863125
+14,B,classifier,25,test log loss,0.48791874075716335
+14,B,classifier,50,test log loss,0.4131642139256804
+14,B,classifier,100,test log loss,0.35822153612516533
+14,B,classifier,200,test log loss,0.33873898210899406
+14,B,classifier,300,test log loss,0.33621877015299567
+14,B,classifier,500,test log loss,0.3353134814084374
+14,B,classifier,700,test log loss,0.33502942009251907
+14,B,classifier,900,test log loss,0.33494280727339903
+14,B,classifier,950,test log loss,0.334893127561041
+14,A,regressor,25,test MAE (log units),0.10165503061356303
+14,A,regressor,50,test MAE (log units),0.12523182764384938
+14,A,regressor,100,test MAE (log units),0.14830426307488448
+14,A,regressor,200,test MAE (log units),0.1618617534773806
+14,A,regressor,300,test MAE (log units),0.16398836983295936
+14,A,regressor,500,test MAE (log units),0.1649873431055793
+14,A,regressor,700,test MAE (log units),0.16525003283918585
+14,A,regressor,900,test MAE (log units),0.1653674693751109
+14,A,regressor,1100,test MAE (log units),0.16538954164278838
+14,A,regressor,1300,test MAE (log units),0.16535327084053794
+14,A,regressor,1500,test MAE (log units),0.16534722247766467
+14,A,regressor,1667,test MAE (log units),0.16536646289471396
+14,A,classifier,25,test log loss,0.48838557572185864
+14,A,classifier,50,test log loss,0.4131056516320904
+14,A,classifier,100,test log loss,0.35695999237645826
+14,A,classifier,200,test log loss,0.3361485836316572
+14,A,classifier,300,test log loss,0.33340394508432586
+14,A,classifier,500,test log loss,0.33262637873735407
+14,A,classifier,700,test log loss,0.33249449916153767
+14,A,classifier,792,test log loss,0.33252210188561987
